@@ -25,7 +25,7 @@ allocated_storage              = 50
 backup_retention_period        = 1
 deletion_protection            = false
 skip_final_snapshot            = true
-secret_recovery_window_in_days = 7   # 7-day recovery window
+secret_recovery_window_in_days = 0   # Set to 7 for production use
 
 # --- Load Balancer ---
 enable_https    = false

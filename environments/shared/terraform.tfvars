@@ -7,7 +7,7 @@ project_name      = "notes-app"
 image_tag_mutability = "MUTABLE"
 scan_on_push         = true
 max_image_count      = 30
-force_delete         = false
+force_delete         = true
 
 # Cross-account pull access for dev, staging, and prod
 cross_account_arns = [

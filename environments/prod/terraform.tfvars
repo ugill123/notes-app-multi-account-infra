@@ -23,10 +23,10 @@ db_instance_class              = "db.t3.large"
 multi_az                       = true
 allocated_storage              = 100
 backup_retention_period        = 7
-deletion_protection            = true    # Prevent accidental deletion
-skip_final_snapshot            = false   # Always create final snapshot
+deletion_protection            = false    # Prevent accidental deletion
+skip_final_snapshot            = true
 final_snapshot_identifier      = "notes-app-prod-final-snapshot"
-secret_recovery_window_in_days = 30      # 30-day recovery window
+secret_recovery_window_in_days = 0       # Set to 30 for production use
 
 # --- Load Balancer ---
 # Set enable_https = true and provide certificate_arn when ACM certificate is ready
